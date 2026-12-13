@@ -4,7 +4,7 @@ Corresponding source for the Skyrim Control 1.4.0 Vortex GPL Flat file (Nexus mo
 
 - [Download matching source](Skyrim-Control-1.4.0-Corresponding-Source.zip)
 - [GPL v3 license text](LICENSE.txt)
-- [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/201916?tab=files)
+- [Nexus mod page] Coming Soon
 
 Installer SHA-256: `c29ae7518daebc748a45758cbe1135a7484b6fcd6ad0a15d373784fec16f8472`  
 Source ZIP SHA-256: `d3bd7695c80022cb726fc222349ce97c0e9ffdd5e8464639dd96e1735b3ae02f`
